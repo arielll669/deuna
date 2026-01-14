@@ -1,0 +1,3 @@
+SUPABASE_URL = "https://pcqxmmikfvipzyiosudk.supabase.co"
+SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBjcXhtbWlrZnZpcHp5aW9zdWRrIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc2ODM5OTcyNSwiZXhwIjoyMDgzOTc1NzI1fQ.PJwUHQ00gwLpotil7y1aS2wMgu9ZbwHBtBtfLILb-t0"
+CODIGO_EXPIRACION_MINUTOS = 5
